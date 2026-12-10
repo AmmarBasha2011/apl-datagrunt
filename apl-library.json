@@ -1,20 +1,20 @@
 {
-  "name": "datagrunt",
-  "package": "datagrunt",
-  "version": "1.0.0",
-  "title": "مكتبة datagrunt للغة APL",
-  "description": "مكتبة datagrunt للغة APL. كلمات عربية للغة APL تلف حزمة datagrunt.",
-  "entry": "datagrunt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datagrunt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datagrunt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datagrunt"
+ "name": "datagrunt",
+ "package": "datagrunt",
+ "version": "1.0.0",
+ "title": "مكتبة datagrunt للغة APL",
+ "description": "قراءة ملفات CSV وExcel وParquet وPDF وتحويلها بأسماء عربية: خطوات المعالجة وتسلسلها.",
+ "entry": "datagrunt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datagrunt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datagrunt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datagrunt"
 }
